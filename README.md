@@ -1,45 +1,127 @@
-\# 🏎️ Car Insurance Claims: Process Mining & Operational Analysis
+**🚗 Car Insurance Claims – Operational Performance & Process Mining Dashboard**
 
 \!\[Python\](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python)  
 \!\[Power BI\](https://img.shields.io/badge/Power\_BI-Dashboard-yellow?logo=power-bi)  
 \!\[Pandas\](https://img.shields.io/badge/Library-Pandas-150458?logo=pandas)  
 \!\[SLA Compliance\](https://img.shields.io/badge/SLA\_Compliance-15.84%25-red)
 
-\#\# 📌 Project Overview  
-This project performs an end-to-end **\*\*Process Mining\*\*** analysis on a synthetic dataset of 30,000 car insurance claims (180,000 events). The goal was to identify why only **\*\*15.8% of claims\*\*** meet the corporate 30-day Service Level Agreement (SLA) and to pinpoint exactly where bottlenecks occur in the lifecycle of a claim.
+📌 Project Overview
+This project delivers an end-to-end Process Mining and Operational Performance analysis of a Car Insurance Claims Event Log dataset containing 30,000 unique claims and ~180,000 process events.
+The goal was to analyze process efficiency, identify operational bottlenecks, monitor SLA compliance, and evaluate resource performance using Python for data engineering and Power BI for advanced analytics and visualization.
+The final output is an interactive Operational Performance Dashboard that enables stakeholders to make data-driven decisions to optimize the insurance claims lifecycle.
 
-\#\#\# 🎯 Key Objectives  
-\* **\*\*Audit Process Health:\*\*** Measure the end-to-end cycle time for claims.  
-\* **\*\*Identify Bottlenecks:\*\*** Locate specific activities causing the most significant delays.  
-\* **\*\*Performance Benchmarking:\*\*** Analyze agent productivity and claim costs across demographics.  
-\* **\*\*Data Storytelling:\*\*** Transform raw event logs into an executive-level Power BI dashboard.
+🎯 Business Objectives
+• Analyze the end-to-end claims lifecycle using event-level data
+• Measure process efficiency and cycle time performance
+• Monitor compliance against a 30-day Service Level Agreement (SLA)
+• Identify process bottlenecks and high-delay activities
+• Evaluate agent performance, claim costs, and demographic trends
+• Provide actionable insights for operational improvement
 
-\---
+🧩 Dataset Description
 
-\#\# 📊 Key Insights & Results  
-\* **\*\*The "FNOL" Bottleneck:\*\*** The *\*First Notification of Loss\** (FNOL) phase is the slowest part of the process, averaging **\*\*360 hours (15 days)\*\***.  
-\* **\*\*Efficiency Gap:\*\*** The average total cycle time is **\*\*35.01 days\*\***, which is 5 days over the target SLA.  
-\* **\*\*Agent Impact:\*\*** Michael Garcia processed the highest volume of high-value claims ($402k+), while Elizabeth Smith showed high efficiency in claim resolution.  
-\* **\*\*Demographics:\*\*** "Middle Age" claimants represent the highest frequency of claims, though average costs remain consistent across groups (\~$5,498).
+• Source: Kaggle – Car Insurance Claims Event Log for Process Mining
 
-\---
+• Key Features:
+ • Case-based event log structure (case_id, activity_name, timestamp)
+ • Claim attributes (claim amount, policy type, accident type)
+ • Resource data (agent, adjuster)
+ • Claimant demographics (age group)
+ • Vehicle details (make, model, year)
+This structure enables true process mining analysis, including sequence tracking, waiting time analysis, and SLA evaluation.
 
-\#\# 🛠️ Tech Stack & Workflow
+🛠️ Technical Approach
+🔹 Data Engineering (Python)
+• Cleaned and preprocessed raw event logs using Pandas
+• Handled missing values and inconsistent timestamps
+• Sorted events by case_id and timestamp to preserve process logic
+• Engineered key metrics:
+End-to-End Cycle Time
+Activity Duration
+Waiting Time Between Activities
+SLA Breach Flags
 
-\#\#\# Phase 1: Data Engineering (Python)  
-The \`claims\_process\_analysis.ipynb\` handles the heavy lifting:  
-\* **\*\*Time Delta Calculation:\*\*** Engineered features to measure the gap between 180,000 timestamps using \`.shift()\` and \`groupby\`.  
-\* **\*\*SLA Tagging:\*\*** Created binary classifiers to flag non-compliant claims.  
-\* **\*\*Data Cleaning:\*\*** Validated that the dataset had zero null values and consistent event ordering.
+🔹 Analytics & Visualization (Power BI)
+• Designed a multi-page Operational Performance Dashboard
+• Built advanced DAX measures for:
+Cycle time calculations
+SLA compliance tracking
+Resource performance metrics
 
-\#\#\# Phase 2: Business Intelligence (Power BI)  
-The \`Operational Performance Dashboard.pdf\` showcases:  
-\* **\*\*Executive KPIs:\*\*** Total Claims, Avg Cycle Time, and SLA Compliance Rate.  
-\* **\*\*Bottleneck Heatmap:\*\*** Visualizes time-heavy activities (Assign Claim, Claim Decision).  
-\* **\*\*Financial Breakdown:\*\*** Claim amounts by policy type (Liability, Comprehensive, Collision).
+• Created interactive visuals for:
+Process efficiency
+Bottleneck detection
+Compliance monitoring
+Agent and financial performance
 
-\---
+📊 Dashboard Structure
+1️⃣ Process Overview
+• Total claims and events
+• Average claim duration
+• Process flow visualization
+• Claims trend analysis
 
+2️⃣ Process Efficiency Analysis
+• Average & median cycle time
+• Cycle time distribution
+• Efficiency by policy type and accident category
+
+3️⃣ Bottleneck Analysis
+• Activity-level duration analysis
+• Identification of high-delay process steps
+• Waiting time comparison across activities
+
+4️⃣ Compliance Monitoring
+• SLA compliance rate (30-day target)
+• SLA breach trends
+• Compliance breakdown by claim type
+
+5️⃣ Resource Performance
+• Claims handled per agent
+• Average processing time per agent
+• Total claim value handled
+• Identification of top and under-performing agents
+
+📈 Key Findings & Insights
+🔹 Process Efficiency & SLA Compliance
+• Average claim cycle time: 35.01 days
+• SLA compliance rate: Only 15.84% of claims meet the 30-day SLA
+• Maximum observed cycle time: 54.12 days
+
+🔹 Bottleneck Identification
+• First Notification of Loss (FNOL) is the primary bottleneck
+• Average duration: 360.16 hours
+• Assign Claim and Claim Decision steps each add ~120 hours of delay
+
+🔹 Resource & Financial Insights
+• Agent Michael Garcia handled the highest total claim value (>$402,000)
+• Average claim amount: $5,498.60
+• Middle-aged claimants represent the highest volume of claims
+
+🧠 Strategic Recommendations
+1. Automate FNOL Intake
+Reduce the largest bottleneck through digital claim submission tools.
+2. Optimize Claim Assignment
+Improve adjuster allocation to reduce administrative waiting times.
+3. Proactive SLA Monitoring
+Prioritize claims approaching 25 days to significantly improve SLA compliance.
+
+🧪 Tools & Skills Demonstrated
+• Python (Pandas, Data Processing)
+• Power BI
+• DAX (Advanced Measures)
+• Process Mining Concepts
+• Operational KPI Design
+• SLA & Compliance Analysis
+• Business Process Optimization
+
+📂 Repository Contents
+/data – Processed event log data
+/notebooks – Python data preparation & KPI engineering
+/powerbi – Power BI dashboard file
+/reports – Process analysis documentation
+
+README.md – Project documentation
 \#\# 📂 Repository Structure  
 \`\`\`text  
 ├── claims\_process\_analysis.ipynb     \# Data cleaning & KPI engineering (Python)  
@@ -52,7 +134,7 @@ The \`Operational Performance Dashboard.pdf\` showcases:
 
 1. **Clone the repo:**  
    Bash  
-   git clone \[https://github.com/YOUR\_USERNAME/YOUR\_REPO\_NAME.git\](https://github.com/YOUR\_USERNAME/YOUR\_REPO\_NAME.git)
+   git clone \[https://github.com/soumimukherjee22/Car-Insurance-Claims-Operational-Performance-Process-Mining-Dashboard-Python-PowerBI.git\](https://github.com/soumimukherjee22/Car-Insurance-Claims-Operational-Performance-Process-Mining-Dashboard-Python-PowerBI.git)
 
 2. **Run Analysis:** Open the .ipynb file in Jupyter or VS Code to see the data transformation steps.  
 3. **View Dashboard:** Open the PDF to see the final visual insights and operational recommendations.
