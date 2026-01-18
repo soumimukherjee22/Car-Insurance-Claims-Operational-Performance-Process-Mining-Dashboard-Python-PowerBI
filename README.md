@@ -10,6 +10,8 @@ This project delivers an end-to-end Process Mining and Operational Performance a
 The goal was to analyze process efficiency, identify operational bottlenecks, monitor SLA compliance, and evaluate resource performance using Python for data engineering and Power BI for advanced analytics and visualization.
 The final output is an interactive Operational Performance Dashboard that enables stakeholders to make data-driven decisions to optimize the insurance claims lifecycle.
 
+---
+
 🎯 Business Objectives
 • Analyze the end-to-end claims lifecycle using event-level data
 • Measure process efficiency and cycle time performance
@@ -17,6 +19,8 @@ The final output is an interactive Operational Performance Dashboard that enable
 • Identify process bottlenecks and high-delay activities
 • Evaluate agent performance, claim costs, and demographic trends
 • Provide actionable insights for operational improvement
+
+---
 
 🧩 Dataset Description
 
@@ -29,6 +33,8 @@ The final output is an interactive Operational Performance Dashboard that enable
  • Claimant demographics (age group)
  • Vehicle details (make, model, year)
 This structure enables true process mining analysis, including sequence tracking, waiting time analysis, and SLA evaluation.
+
+---
 
 🛠️ Technical Approach
 🔹 Data Engineering (Python)
@@ -53,6 +59,8 @@ Process efficiency
 Bottleneck detection
 Compliance monitoring
 Agent and financial performance
+
+---
 
 📊 Dashboard Structure
 1️⃣ Process Overview
@@ -82,6 +90,8 @@ Agent and financial performance
 • Total claim value handled
 • Identification of top and under-performing agents
 
+---
+
 📈 Key Findings & Insights
 🔹 Process Efficiency & SLA Compliance
 • Average claim cycle time: 35.01 days
@@ -98,6 +108,8 @@ Agent and financial performance
 • Average claim amount: $5,498.60
 • Middle-aged claimants represent the highest volume of claims
 
+---
+
 🧠 Strategic Recommendations
 1. Automate FNOL Intake
 Reduce the largest bottleneck through digital claim submission tools.
@@ -105,6 +117,8 @@ Reduce the largest bottleneck through digital claim submission tools.
 Improve adjuster allocation to reduce administrative waiting times.
 3. Proactive SLA Monitoring
 Prioritize claims approaching 25 days to significantly improve SLA compliance.
+
+---
 
 🧪 Tools & Skills Demonstrated
 • Python (Pandas, Data Processing)
@@ -115,19 +129,22 @@ Prioritize claims approaching 25 days to significantly improve SLA compliance.
 • SLA & Compliance Analysis
 • Business Process Optimization
 
+---
+
 📂 Repository Contents
 /data – Processed event log data
 /notebooks – Python data preparation & KPI engineering
 /powerbi – Power BI dashboard file
 /reports – Process analysis documentation
 
+---
+
 README.md – Project documentation
-\#\# 📂 Repository Structure  
-\`\`\`text  
-├── claims\_process\_analysis.ipynb     \# Data cleaning & KPI engineering (Python)  
-├── activity\_duration.csv             \# Processed dataset for BI tools  
-├── Operational\_Dashboard.pdf         \# Exported view of the Power BI report  
-└── README.md                         \# Project documentation  
+📂 Repository Structure  
+├── claims\_process\_analysis.ipynb     # Data cleaning & KPI engineering (Python)  
+├── activity\_duration.csv              # Processed dataset for BI tools  
+├── Operational\_Dashboard.pdf          # Exported view of the Power BI report  
+└── README.md                           # Project documentation  
 ---
 
 🚀 How to Use
@@ -139,7 +156,7 @@ README.md – Project documentation
 2. **Run Analysis:** Open the .ipynb file in Jupyter or VS Code to see the data transformation steps.  
 3. **View Dashboard:** Open the PDF to see the final visual insights and operational recommendations.
 
-## ---
+---
 
 **💡 Recommendations**
 
